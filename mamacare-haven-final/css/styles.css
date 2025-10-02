@@ -1,0 +1,27 @@
+
+:root{
+  --bg1:#fff7fb; --bg2:#fffaf6; --accent:#ff7aa2; --muted:#6b7280;
+  --card-radius:14px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:#1f2937;overflow-x:hidden}
+#bg-shapes{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+#bg-shapes::before,#bg-shapes::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:0.9;transition:transform 0.6s ease}
+#bg-shapes::before{width:520px;height:520px;left:-120px;top:-80px;background:radial-gradient(circle at 30% 30%, rgba(255,122,162,0.18), transparent 40%), radial-gradient(circle at 70% 70%, rgba(255,214,224,0.12), transparent 30%);animation:float1 10s ease-in-out infinite}
+#bg-shapes::after{width:420px;height:420px;right:-80px;bottom:-120px;background:radial-gradient(circle at 40% 30%, rgba(255,200,220,0.14), transparent 30%), radial-gradient(circle at 60% 70%, rgba(255,235,240,0.09), transparent 40%);animation:float2 12s ease-in-out infinite}
+@keyframes float1{0%{transform:translateY(0) translateX(0)}50%{transform:translateY(-18px) translateX(8px)}100%{transform:translateY(0) translateX(0)}}
+@keyframes float2{0%{transform:translateY(0) translateX(0)}50%{transform:translateY(18px) translateX(-10px)}100%{transform:translateY(0) translateX(0)}}
+.brand{color:#6b2146;font-weight:700}
+.logo{width:44px;height:44px;border-radius:8px}
+.card{border-radius:var(--card-radius);background:linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.85));box-shadow:0 12px 30px rgba(12,15,20,0.06);transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s}
+.animated-card:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(12,15,20,0.08)}
+.btn-dynamic{transition:all .18s ease;border-radius:10px;padding:.55rem .8rem}
+.btn-dynamic:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(255,122,162,0.12)}
+.form-control:focus,.form-select:focus{box-shadow:0 6px 18px rgba(255,122,162,0.08);border-color:var(--accent)}
+.photo-preview{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.photo-item{position:relative;width:110px;height:110px;border-radius:8px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center;border:1px solid rgba(12,15,20,0.03)}
+.photo-item img{width:100%;height:100%;object-fit:cover}
+.photo-remove{position:absolute;top:6px;right:6px;background:rgba(0,0,0,0.6);color:#fff;border:none;border-radius:50%;width:26px;height:26px;cursor:pointer}
+.table-hover tbody tr:hover{background:linear-gradient(90deg, rgba(255,218,230,0.6), rgba(255,243,245,0.6))}
+@media (max-width:720px){.card{padding:16px}}

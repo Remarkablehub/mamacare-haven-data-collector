@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MamaCare Haven - Field Data Collector</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-soft">
+
+  <!-- animated background shapes -->
+  <div id="bg-shapes" aria-hidden="true"></div>
+
+  <header class="py-3 mb-4 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <a href="index.html" class="d-flex align-items-center text-decoration-none brand-link">
+        <div class="logo-wrap me-2">
+          <!-- animated SVG logo -->
+          <svg id="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="44" height="44" role="img" aria-label="MamaCare Haven logo">
+            <defs>
+              <linearGradient id="lg" x1="0" x2="1">
+                <stop offset="0" stop-color="#ff9aa2"/><stop offset="1" stop-color="#ffdde1"/>
+              </linearGradient>
+            </defs>
+            <rect rx="20" width="120" height="120" fill="url(#lg)"/>
+            <g transform="translate(12,12)">
+              <path class="petal" d="M36 16c-6 0-10 4-10 9s4 9 10 9 10-4 10-9-4-9-10-9z" fill="#fff" opacity="0.95"/>
+              <path d="M36 38c-8 0-24 8-24 20v6h48v-6c0-12-16-20-24-20z" fill="#6b2146" opacity="0.95"/>
+            </g>
+          </svg>
+        </div>
+        <span class="fs-4 fw-bold brand">MamaCare Haven</span>
+      </a>
+      <div class="d-flex align-items-center">
+        <select id="languageSelect" class="form-select form-select-sm me-2">
+          <option value="en">English</option>
+          <option value="local">Local Language</option>
+        </select>
+        <a href="admin.html" class="btn btn-outline-primary btn-sm btn-dynamic">Dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="row g-4">
+      <div class="col-12">
+        <div class="card shadow-soft animated-card">
+          <div class="card-body">
+            <h1 class="card-title">Holistic Women's Health Field Data Collector</h1>
+            <p class="text-muted">Mobile-first, offline-capable tool to capture facility data, photos and GPS.</p>
+            <div id="statusMessages" class="mb-3"></div>
+
+            <form id="dataForm" class="needs-validation" novalidate>
+              <div id="formContainer" class="row g-3">
+                <!-- form fields generated here -->
+              </div>
+
+              <div class="mt-4 d-flex gap-2">
+                <button type="button" id="saveButton" class="btn btn-outline-secondary btn-dynamic">Save Draft</button>
+                <button type="submit" class="btn btn-primary btn-dynamic">Submit Data</button>
+              </div>
+            </form>
+
+            <div id="offlineIndicator" class="alert alert-warning mt-3 d-none" role="alert">
+              <strong>Offline:</strong> Data will be saved locally and synced when online.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="mt-5 py-4 text-center text-muted small">
+    © MamaCare Haven — Field Data Collector
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/localforage/1.10.0/localforage.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- App scripts -->
+  <script src="js/translations.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

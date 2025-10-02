@@ -1,0 +1,1 @@
+const translationManager=(function(){const t={en:{photos_uploaded:'Photos uploaded',location_obtained:'Location obtained',location_error:'Unable to get location',data_submitted:'Data submitted',data_saved:'Draft saved'}};let lang='en';return{setLang(l){lang=l},translate(k){return t[lang]&&t[lang][k]?t[lang][k]:k}}})();

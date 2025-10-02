@@ -1,0 +1,152 @@
+{
+  "title": "MamaCare Haven \u2014 Holistic Women\u2019s Health Field Data Collection",
+  "version": "1.1",
+  "questions": [
+    {
+      "id": "facility_name",
+      "type": "text",
+      "label": "Facility Name",
+      "required": true
+    },
+    {
+      "id": "facility_type",
+      "type": "select",
+      "label": "Type of Facility",
+      "options": [
+        "OB-GYN",
+        "Maternity Clinic",
+        "Women\u2019s Health Centre",
+        "General Hospital",
+        "Fertility Clinic",
+        "Mental Health Clinic",
+        "Other"
+      ],
+      "required": true
+    },
+    {
+      "id": "address",
+      "type": "textarea",
+      "label": "Facility Address",
+      "required": true
+    },
+    {
+      "id": "contact_person",
+      "type": "text",
+      "label": "Contact Person (Name & Phone)",
+      "required": true
+    },
+    {
+      "id": "services_offered",
+      "type": "checkbox",
+      "label": "Services Offered",
+      "options": [
+        "Antenatal Care",
+        "Delivery Services",
+        "Postnatal Care",
+        "Family Planning",
+        "Telehealth",
+        "EHR",
+        "Fibroid Treatment",
+        "Cancer Screening",
+        "STD/STI Testing",
+        "Mental Health Services",
+        "Menopause Management",
+        "Puberty Education"
+      ],
+      "required": true
+    },
+    {
+      "id": "staff_numbers",
+      "type": "number",
+      "label": "Number of Staff",
+      "required": false
+    },
+    {
+      "id": "telehealth",
+      "type": "radio",
+      "label": "Telehealth Available?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "required": true
+    },
+    {
+      "id": "ehr",
+      "type": "radio",
+      "label": "Electronic Health Records (EHR) Available?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "required": true
+    },
+    {
+      "id": "partnership_interest",
+      "type": "radio",
+      "label": "Interested in MamaCare Partnership?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "required": true
+    },
+    {
+      "id": "gps",
+      "type": "location",
+      "label": "GPS Location",
+      "required": true
+    },
+    {
+      "id": "photos",
+      "type": "file",
+      "label": "Upload Facility Photos (Avoid patient faces)",
+      "accept": [
+        "image/*"
+      ],
+      "multiple": true,
+      "required": false
+    },
+    {
+      "id": "disease_focus",
+      "type": "checkbox",
+      "label": "Special Focus / Diseases Treated",
+      "options": [
+        "Maternal Mortality",
+        "Fibroids",
+        "Cancer Screening",
+        "STDs/STIs",
+        "Mental Health",
+        "Menopause Care",
+        "Puberty Education",
+        "General Women\u2019s Health"
+      ],
+      "required": false
+    },
+    {
+      "id": "equipment_available",
+      "type": "checkbox",
+      "label": "Medical Equipment Available",
+      "options": [
+        "Ultrasound",
+        "X-Ray",
+        "Laboratory",
+        "Teleconsultation Devices",
+        "Other"
+      ],
+      "required": false
+    },
+    {
+      "id": "community_outreach",
+      "type": "textarea",
+      "label": "Community Outreach / Awareness Programs",
+      "required": false
+    },
+    {
+      "id": "notes",
+      "type": "textarea",
+      "label": "Additional Notes",
+      "required": false
+    }
+  ]
+}
